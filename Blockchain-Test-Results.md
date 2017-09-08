@@ -27,7 +27,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | Folder                 | Date       | Total | Pass | Fail | Status |
 | ---------------------- |:----------:| -----:| -----:| -----:| -----:|
 | TransitionTests        |            |    | | | UNKNOWN |
-| bcBlockGasLimitTest    | 2017-09-08 | 24 | 24 | 0| ✓ |
+| bcBlockGasLimitTest    |            |    | | | UNKNOWN |
 | bcExploitTest          |            |    | | | UNKNOWN |
 | bcForgedTest           |            | | | | UNKNOWN |
 | bcForkStressTest       |            | | | | UNKNOWN |
@@ -36,10 +36,10 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcMultiChainTest       |            | | | | UNKNOWN |
 | bcRandomBlockhashTest  |            | | | | UNKNOWN |
 | bcStateTests           |            | | | | UNKNOWN |
-| bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
+| bcTotalDifficultyTest  |            |    | | | UNKNOWN |
 | bcUncleHeaderValiditiy |            | | | | UNKNOWN |
 | bcUncleTest            |            | | | | UNKNOWN |
-| bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
+| bcValidBlockTest       |            |    | | | UNKNOWN |
 | bcWalletTest           |            | | | | UNKNOWN |
 
 
