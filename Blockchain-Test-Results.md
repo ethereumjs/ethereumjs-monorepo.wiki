@@ -15,7 +15,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ |
 | bcStateTests           |            | 32 | 24 | 8 | ✖ |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
-| bcUncleHeaderValiditiy |            | | | | UNKNOWN |
+| bcUncleHeaderValiditiy |            | 112 | 110 | 2 | ✖ |
 | bcUncleTest            |            | | | | UNKNOWN |
 | bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
 | bcWalletTest           |            | | | | UNKNOWN |
