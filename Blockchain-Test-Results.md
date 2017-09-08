@@ -11,8 +11,8 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcForkStressTest       | 2017-09-08 | 8  | 8  | 0 | ✓ |
 | bcGasPricerTest        | 2017-09-08 | 12 | 12 | 0 | ✓ |
 | bcInvalidHeaderTest    | 2017-09-08 | 88 | 86 | 2 | ✖ |
-| bcMultiChainTest       |            | 36 | 4  | 2 | ✖ |
-| bcRandomBlockhashTest  |            | | | | UNKNOWN |
+| bcMultiChainTest       | 2017-09-08 | 36 | 4  | 2 | ✖ |
+| bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ |
 | bcStateTests           |            | | | | UNKNOWN |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
 | bcUncleHeaderValiditiy |            | | | | UNKNOWN |
