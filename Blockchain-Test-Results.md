@@ -16,7 +16,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcStateTests           |            | 32 | 24 | 8 | ✖ |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
 | bcUncleHeaderValiditiy |            | 112 | 110 | 2 | ✖ |
-| bcUncleTest            |            | | | | UNKNOWN |
+| bcUncleTest            |            | 96 | 96 | 0 | ✓ |
 | bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
 | bcWalletTest           |            | | | | UNKNOWN |
 
