@@ -1,0 +1,54 @@
+Results for running blockchain tests, feel free to add new results to the table.
+
+## master Branch
+
+| Folder                 | Date       | Total | Pass | Fail | Status |
+| ---------------------- |:----------:| -----:| -----:| -----:| -----:|
+| TransitionTests        |            |    | | | UNKNOWN |
+| bcBlockGasLimitTest    | 2017-09-08 | 24 | 24 | 0| ✓ |
+| bcExploitTest          |            |    | | | UNKNOWN |
+| bcForgedTest           |            | | | | UNKNOWN |
+| bcForkStressTest       |            | | | | UNKNOWN |
+| bcGasPricerTest        |            | | | | UNKNOWN |
+| bcInvalidHeaderTest    |            | | | | UNKNOWN |
+| bcMultiChainTest       |            | | | | UNKNOWN |
+| bcRandomBlockhashTest  |            | | | | UNKNOWN |
+| bcStateTests           |            | | | | UNKNOWN |
+| bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
+| bcUncleHeaderValiditiy |            | | | | UNKNOWN |
+| bcUncleTest            |            | | | | UNKNOWN |
+| bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
+| bcWalletTest           |            | | | | UNKNOWN |
+
+
+
+## wip/metropolis Branch
+
+| Folder                 | Date       | Total | Pass | Fail | Status |
+| ---------------------- |:----------:| -----:| -----:| -----:| -----:|
+| TransitionTests        |            |    | | | UNKNOWN |
+| bcBlockGasLimitTest    | 2017-09-08 | 24 | 24 | 0| ✓ |
+| bcExploitTest          |            |    | | | UNKNOWN |
+| bcForgedTest           |            | | | | UNKNOWN |
+| bcForkStressTest       |            | | | | UNKNOWN |
+| bcGasPricerTest        |            | | | | UNKNOWN |
+| bcInvalidHeaderTest    |            | | | | UNKNOWN |
+| bcMultiChainTest       |            | | | | UNKNOWN |
+| bcRandomBlockhashTest  |            | | | | UNKNOWN |
+| bcStateTests           |            | | | | UNKNOWN |
+| bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
+| bcUncleHeaderValiditiy |            | | | | UNKNOWN |
+| bcUncleTest            |            | | | | UNKNOWN |
+| bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
+| bcWalletTest           |            | | | | UNKNOWN |
+
+
+Folders with test cases can be run with:
+
+```
+node ./tests/tester -b --dir='bcBlockGasLimitTest'`
+```
+
+Note: This only works once https://github.com/ethereumjs/ethereumjs-vm/pull/193 is merged.
+
+``GeneralStateTests`` sub folder is not included in the table above. Please feel free to post test results anyway, will add a new table row.
