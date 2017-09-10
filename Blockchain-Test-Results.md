@@ -20,7 +20,8 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
 | bcWalletTest           |            | | | | UNKNOWN |
 
-Failing test cases
+Failing test cases:
+
 1) BLOCKHASH_Bounds (only first)
 2) ChainAtoChainB_BlockHash
 3) log1_wrongBloom, wrongReceiptTrie
