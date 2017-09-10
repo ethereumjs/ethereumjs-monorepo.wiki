@@ -10,16 +10,20 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcForgedTest           | 2017-09-08 | 0  | 0  | 0 | ✓ |
 | bcForkStressTest       | 2017-09-08 | 8  | 8  | 0 | ✓ |
 | bcGasPricerTest        | 2017-09-08 | 12 | 12 | 0 | ✓ |
-| bcInvalidHeaderTest    | 2017-09-10 | 88 | 86 | 2 | ✖ |
-| bcMultiChainTest       | 2017-09-10 | 36 | 34  | 2 | ✖ |
+| bcInvalidHeaderTest    | 2017-09-10 | 88 | 86 | 2 | ✖ (3) |
+| bcMultiChainTest       | 2017-09-10 | 36 | 34  | 2 | ✖ (2) |
 | bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ |
-| bcStateTests           | 2017-09-10 | 32 | 24 | 8 | ✖ |
+| bcStateTests           | 2017-09-10 | 32 | 24 | 8 | ✖ (1) |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
 | bcUncleHeaderValiditiy | 2017-09-08 | 112 | 110 | 2 | ✖ |
 | bcUncleTest            | 2017-09-08 | 96 | 96 | 0 | ✓ |
 | bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
 | bcWalletTest           |            | | | | UNKNOWN |
 
+Failing test cases
+1) BLOCKHASH_Bounds (only first)
+2) ChainAtoChainB_BlockHash
+3) log1_wrongBloom, wrongReceiptTrie
 
 
 ## wip/metropolis Branch
