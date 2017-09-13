@@ -24,7 +24,7 @@ Failing test cases:
 
 1) BLOCKHASH_Bounds (only first)
 2) ChainAtoChainB_BlockHash
-3) log1_wrongBloom, wrongReceiptTrie
+3) GasLimitHigherThan2p63m1
 4) RecallSuicidedContractInOneBlock
 5) gasLimitLTGasUsageUncle
 
