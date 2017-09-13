@@ -25,7 +25,7 @@ Failing test cases:
 1) BLOCKHASH_Bounds (only first)
 2) ChainAtoChainB_BlockHash
 3) log1_wrongBloom, wrongReceiptTrie
-4) blockhash0
+4) blockhash0, blockhashOutOfRange
 
 
 ## wip/metropolis Branch
