@@ -12,7 +12,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcGasPricerTest        | 2017-09-08 | 12 | 12 | 0 | ✓ |
 | bcInvalidHeaderTest    | 2017-09-10 | 88 | 86 | 2 | ✖ (3) |
 | bcMultiChainTest       | 2017-09-10 | 36 | 34  | 2 | ✖ (2) |
-| bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ |
+| bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ (6) |
 | bcStateTests           | 2017-09-10 | 32 | 24 | 8 | ✖ (1) |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
 | bcUncleHeaderValiditiy | 2017-09-08 | 112 | 110 | 2 | ✖ (5) |
@@ -27,6 +27,7 @@ Failing test cases:
 3) GasLimitHigherThan2p63m1
 4) RecallSuicidedContractInOneBlock
 5) gasLimitLTGasUsageUncle
+6) randomStatetest218BC, randomStatetest240BC, randomStatetest255BC,...
 
 ## wip/metropolis Branch
 #Blockchain test results 9/12/2017: https://gist.github.com/jwasinger/6972f35e916fb462e72cd3e81b4b1dd1
