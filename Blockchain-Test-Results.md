@@ -17,7 +17,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
 | bcUncleHeaderValiditiy | 2017-09-08 | 112 | 110 | 2 | ✖ |
 | bcUncleTest            | 2017-09-08 | 96 | 96 | 0 | ✓ |
-| bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ |
+| bcValidBlockTest       | 2017-09-08 | 80 | 78 | 2 | ✖ (4) |
 | bcWalletTest           |            | | | | UNKNOWN |
 
 Failing test cases:
@@ -25,6 +25,7 @@ Failing test cases:
 1) BLOCKHASH_Bounds (only first)
 2) ChainAtoChainB_BlockHash
 3) log1_wrongBloom, wrongReceiptTrie
+4) blockhash0
 
 
 ## wip/metropolis Branch
