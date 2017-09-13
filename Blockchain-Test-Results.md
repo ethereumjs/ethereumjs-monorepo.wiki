@@ -15,7 +15,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ |
 | bcStateTests           | 2017-09-10 | 32 | 24 | 8 | ✖ (1) |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
-| bcUncleHeaderValiditiy | 2017-09-08 | 112 | 110 | 2 | ✖ |
+| bcUncleHeaderValiditiy | 2017-09-08 | 112 | 110 | 2 | ✖ (5) |
 | bcUncleTest            | 2017-09-08 | 96 | 96 | 0 | ✓ |
 | bcValidBlockTest       | 2017-09-13 | 80 | 78 | 2 | ✖ (4) |
 | bcWalletTest           |            | | | | UNKNOWN |
@@ -26,7 +26,7 @@ Failing test cases:
 2) ChainAtoChainB_BlockHash
 3) log1_wrongBloom, wrongReceiptTrie
 4) RecallSuicidedContractInOneBlock
-
+5) gasLimitLTGasUsageUncle
 
 ## wip/metropolis Branch
 #Blockchain test results 9/12/2017: https://gist.github.com/jwasinger/6972f35e916fb462e72cd3e81b4b1dd1
