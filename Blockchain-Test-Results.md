@@ -13,7 +13,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 | bcInvalidHeaderTest    | 2017-09-10 | 88 | 86 | 2 | ✖ (3) |
 | bcMultiChainTest       | 2017-09-10 | 36 | 34  | 2 | ✖ (2) |
 | bcRandomBlockhashTest  | 2017-09-08 | 384 | 362 | 22 | ✖ (6) |
-| bcStateTests           | 2017-09-10 | 32 | 24 | 8 | ✖ (1) |
+| bcStateTests           | 2017-09-13 | 32 | 24 | 8 | ✖ (1) |
 | bcTotalDifficultyTest  | 2017-09-08 | 40 | 40 | 0 | ✓ |
 | bcUncleHeaderValiditiy | 2017-09-08 | 112 | 110 | 2 | ✖ (5) |
 | bcUncleTest            | 2017-09-08 | 96 | 96 | 0 | ✓ |
@@ -22,7 +22,7 @@ Results for running blockchain tests, feel free to add new results to the table.
 
 Failing test cases:
 
-1) BLOCKHASH_Bounds (only first)
+1) BLOCKHASH_Bounds, OOGStateCopyContainingDeletedContract, blockhashTests, suicideCoinbase
 2) ChainAtoChainB_BlockHash
 3) GasLimitHigherThan2p63m1
 4) RecallSuicidedContractInOneBlock
