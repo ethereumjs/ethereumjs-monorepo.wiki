@@ -40,8 +40,8 @@ Failing test cases:
 | bcForgedTest           | 2017-09-18 | 0  | 0  | 0 | ✓ |
 | bcForkStressTest       | 2017-09-18 | 8  | 8  | 0 | ✓ |
 | bcGasPricerTest        | 2017-09-18 | 12 | 10 | 2 | ✖ (1) |
-| bcInvalidHeaderTest    |            | | | | UNKNOWN |
-| bcMultiChainTest       |            | | | | UNKNOWN |
+| bcInvalidHeaderTest    | 2017-09-10 | 88 | 86 | 2 | ✖ |
+| bcMultiChainTest       | 2017-09-10 | 36 | 34  | 2 | ✖ |
 | bcRandomBlockhashTest  |            | | | | UNKNOWN |
 | bcStateTests           |            | | | | UNKNOWN |
 | bcTotalDifficultyTest  |            |    | | | UNKNOWN |
