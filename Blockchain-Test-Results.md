@@ -44,13 +44,14 @@ Failing test cases:
 | bcMultiChainTest       | 2017-09-18 | 36 | 34  | 2 | ✖ |
 | bcRandomBlockhashTest  | 2017-09-18 | 384 | 362 | 22 | ✖ |
 | bcStateTests           | 2017-09-18 | 32 | 24 | 8 | ✖ |
-| bcTotalDifficultyTest  |            |    | | | UNKNOWN |
+| bcTotalDifficultyTest  | 2017-09-18 | 40 | 38 | 2 | ✖ (2) |
 | bcUncleHeaderValiditiy |            | | | | UNKNOWN |
 | bcUncleTest            |            | | | | UNKNOWN |
 | bcValidBlockTest       |            |    | | | UNKNOWN |
 | bcWalletTest           |            | | | | UNKNOWN |
 
 1) RPC_API_Test
+2) sideChainWithNewMaxDifficultyStartingFromBlock3AfterBlock4
 
 Folders with test cases can be run with:
 
