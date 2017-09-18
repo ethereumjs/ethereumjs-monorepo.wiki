@@ -36,8 +36,8 @@ Failing test cases:
 | ---------------------- |:----------:| -----:| -----:| -----:| -----:|
 | TransitionTests        |            |    | | | UNKNOWN |
 | bcBlockGasLimitTest    | 2017-09-18 | 24 | 24 | 0 | ✓ |
-| bcExploitTest          |            |    | | | UNKNOWN |
-| bcForgedTest           |            | | | | UNKNOWN |
+| bcExploitTest          | 2017-09-18 | 16 | 16 | 0 | ✓ |
+| bcForgedTest           | 2017-09-18 | 0  | 0  | 0 | ✓ |
 | bcForkStressTest       |            | | | | UNKNOWN |
 | bcGasPricerTest        |            | | | | UNKNOWN |
 | bcInvalidHeaderTest    |            | | | | UNKNOWN |
