@@ -54,7 +54,7 @@ Failing test cases:
 Folders with test cases can be run with:
 
 ```
-node ./tests/tester -b --dir='bcBlockGasLimitTest'`
+node ./tests/tester -b --dir='bcBlockGasLimitTest'
 ```
 
 Note: This only works once https://github.com/ethereumjs/ethereumjs-vm/pull/193 is merged.
