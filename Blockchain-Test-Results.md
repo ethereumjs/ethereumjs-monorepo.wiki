@@ -43,7 +43,7 @@ Failing test cases:
 | bcInvalidHeaderTest    | 2017-09-18 | 88 | 86 | 2 | ✖ |
 | bcMultiChainTest       | 2017-09-18 | 36 | 34  | 2 | ✖ |
 | bcRandomBlockhashTest  | 2017-09-18 | 384 | 362 | 22 | ✖ |
-| bcStateTests           |            | | | | UNKNOWN |
+| bcStateTests           | 2017-09-18 | 32 | 24 | 8 | ✖ |
 | bcTotalDifficultyTest  |            |    | | | UNKNOWN |
 | bcUncleHeaderValiditiy |            | | | | UNKNOWN |
 | bcUncleTest            |            | | | | UNKNOWN |
