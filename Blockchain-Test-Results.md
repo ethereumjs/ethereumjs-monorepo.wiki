@@ -35,7 +35,7 @@ Failing test cases:
 | Folder                 | Date       | Total | Pass | Fail | Status |
 | ---------------------- |:----------:| -----:| -----:| -----:| -----:|
 | TransitionTests        |            |    | | | UNKNOWN |
-| bcBlockGasLimitTest    |            |    | | | UNKNOWN |
+| bcBlockGasLimitTest    | 2017-09-18 | 24 | 24 | 0 | ✓ |
 | bcExploitTest          |            |    | | | UNKNOWN |
 | bcForgedTest           |            | | | | UNKNOWN |
 | bcForkStressTest       |            | | | | UNKNOWN |
